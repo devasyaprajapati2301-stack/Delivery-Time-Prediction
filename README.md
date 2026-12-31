@@ -74,9 +74,9 @@ Actual validation results should be added after running the notebook.
 
 | Model | Validation MAE |
 |---|---:|
-| Average Baseline | To be calculated |
-| CatBoost Regressor | To be calculated |
-| Gradient Boosting Regressor | To be calculated |
+| Average Baseline | 7.63 |
+| CatBoost Regressor | 3.08 |
+| Gradient Boosting Regressor | 3.56 |
 
 The goal is to achieve at least a **30% reduction in MAE compared with the average baseline**.
 
